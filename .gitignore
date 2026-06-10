@@ -3,3 +3,4 @@ dist/
 .env
 *.log
 apps/server/data/
+task.md
